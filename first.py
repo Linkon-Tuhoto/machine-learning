@@ -56,19 +56,43 @@ print(bool("Kamau"))
 print(bool(25))
 
 #Lists
-list = ["apple", "red", "goat", "pupil", "mine"]
-print(len(list))
+mylist = ["apple", "red", "goat", "pupil", "mine"]
+print(len(mylist))
 #accessing list by item
-print(list[3])
+print(mylist[3])
 #range of indexes
-print(list[1:3])
+print(mylist[1:3])
 #changing items
-list[1]="soda"
-print(list)
+mylist[1]="soda"
+print(mylist)
 #changing range of items
-list[0:2] = ["kamaa", "mbwa"]
-print(list)
+mylist[0:2] = ["kamaa", "mbwa"]
+print(mylist)
 
 def greet(name):
     return f"Hello, {name}! Welcome to Python."
 print(greet("Developer"))
+
+#TUPLES
+this = ("apple", "orange", "banana")
+print(this)
+#Not amust they have parenthesis
+this1= "apples", "oranges", "bananas"
+print(len(this1))
+#Acess tuples
+print(this[0])
+
+#update tuples
+
+#g = ("kuku", "man", "kemu")
+#h = list(g)
+#h[1] = "cup"
+#g = tuple(h)
+#print(g)
+
+#adding
+i = ("let", "kuja", "not")
+j = list(i)
+j.append("orange")
+i = tuple(j)
+print(i)
